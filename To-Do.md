@@ -1,0 +1,1 @@
+1. Start copying variables instead of referring them. This should fix the problem when updating agents positions.
