@@ -1,1 +1,3 @@
-Welcome to the Opytimizer wiki!
+# Opytimizer
+
+A wiki is basically an encyclopedia of our repository. Additional information and important stuff will be referred here. Stay tuned for newest updates and other mind-blowing trends!
