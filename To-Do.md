@@ -1,10 +1,10 @@
-## Core structure
+### Core structure
 1. Plotting and visualizing the data and its outcomes.
 
-## Optimizers
+### Optimizers
 1. Bat Algorithm
 2. Cuckoo Search
 3. Firefly Algorithm
 
-## Testing
+### Testing
 1. Tests, always.
