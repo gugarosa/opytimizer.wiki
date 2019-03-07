@@ -1,1 +1,1 @@
-Welcome to the opytimizer wiki!
+Welcome to the Opytimizer wiki!
