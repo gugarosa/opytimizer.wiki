@@ -1,3 +1,8 @@
+# Core structure
+1. Plotting and visualizing the data and its outcomes.
+
+# Optimizers
 1. Implement new meta-heuristic algorithms.
-2. Plotting and visualizing the data and its outcomes.
-2. Tests, always.
+
+# Testing
+1. Tests, always.
