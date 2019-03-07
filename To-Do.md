@@ -1,4 +1,4 @@
-### Core structure
+### Core
 1. Plotting and visualizing the data and its outcomes.
 
 ### Optimizers
