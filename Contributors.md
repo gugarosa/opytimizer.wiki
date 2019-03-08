@@ -8,6 +8,9 @@ João Paulo Papa
 
 ## Algorithms
 
+### Bat Algorithm
+Gustavo Henrique de Rosa
+
 ### Flower Pollination Algorithm
 Douglas Rodrigues
 
