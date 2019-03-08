@@ -8,11 +8,8 @@ João Paulo Papa
 
 ## Algorithms
 
-### Bat Algorithm
+### Bat Algorithm, Particle Swarm Optimization
 Gustavo Henrique de Rosa
 
 ### Flower Pollination Algorithm
 Douglas Rodrigues
-
-### Particle Swarm Optimization
-Gustavo Henrique de Rosa
