@@ -8,7 +8,7 @@ João Paulo Papa
 
 ## Algorithms
 
-### Bat Algorithm, Cuckoo Search, Firefly Algorithm, Particle Swarm Optimization
+### Adaptive Inertia Weight Particle Swarm Optimization, Bat Algorithm, Cuckoo Search, Firefly Algorithm, Particle Swarm Optimization
 Gustavo Henrique de Rosa
 
 ### Flower Pollination Algorithm
