@@ -1,0 +1,18 @@
+## Must read
+1. [Introduction](https://github.com/gugarosa/opytimizer/wiki)
+
+## Code resources
+1. [Tutorial: Your first optimization]()
+2. [Snippets]()
+3. [Types of Optimizers]()
+
+## Integrations
+1. [PyTorch]()
+2. [Scikit-Learn]()
+3. [Tensorflow]()
+
+## Other resources
+1. [Contributors](https://github.com/gugarosa/opytimizer/wiki/Contributors)
+2. [Frequently Asked Questions]()
+3. [Testing](https://github.com/gugarosa/opytimizer/wiki/Testing)
+4. [To-Do](https://github.com/gugarosa/opytimizer/wiki/To-Do)
