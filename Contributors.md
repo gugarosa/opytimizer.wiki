@@ -8,6 +8,8 @@ João Paulo Papa
 
 ## Algorithms
 
+Algorithms, Optimizers? We will always need more and more. Why don't you come and help us in this task?
+
 ### AIWPSO, BA, CS, FA, PSO
 Gustavo Henrique de Rosa
 
