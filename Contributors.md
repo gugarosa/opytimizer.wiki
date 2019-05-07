@@ -16,7 +16,7 @@ João Paulo Papa
 
 Algorithms, Optimizers? We will always need more and more. Why don't you come and help us in this task?
 
-### ABC, AIWPSO, BA, BHA, CS, FA, HS, IHS, PSO
+### ABC, AIWPSO, BA, BHA, CS, FA, HS, IHS, PSO, WCA
 Gustavo Henrique de Rosa
 
 ### FPA
