@@ -8,7 +8,7 @@ Gustavo Henrique de Rosa
 
 ## Contributors
 
-Algorithms, Optimizers? We will always need more and more. Why don't you come and help us in this task?
+Algorithms, Optimizers? Integrations? We will always need more and more. Why don't you come and help us in this task?
 
 Douglas Rodrigues
 
