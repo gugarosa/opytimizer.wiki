@@ -6,14 +6,14 @@ Someone gotta get its hands in the dirty.
 
 Gustavo Henrique de Rosa
 
-## Advisor
-
-An idea begins from somewhere. And we get inspired by that.
-
-João Paulo Papa
-
 ## Contributors
 
 Algorithms, Optimizers? We will always need more and more. Why don't you come and help us in this task?
 
 Douglas Rodrigues
+
+## Advisor
+
+An idea begins from somewhere. And we get inspired by that.
+
+João Paulo Papa
