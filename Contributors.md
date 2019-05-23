@@ -12,12 +12,8 @@ An idea begins from somewhere. And we get inspired by that.
 
 João Paulo Papa
 
-## Algorithms
+## Contributors
 
 Algorithms, Optimizers? We will always need more and more. Why don't you come and help us in this task?
 
-### ABC, AIWPSO, BA, BHA, CS, FA, HS, IHS, PSO, WCA
-Gustavo Henrique de Rosa
-
-### FPA
 Douglas Rodrigues
