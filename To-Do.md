@@ -3,7 +3,7 @@
 2. Plot benchmarking functions by feeding some input.
 
 ### Functions
-1. Implement ways to handle multi objective functions and constraints.
+1. Implement more ways to handle multi objective functions.
 
 ### Math
 1. Add pre-defined benchmarking functions.
