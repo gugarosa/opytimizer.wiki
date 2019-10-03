@@ -7,9 +7,11 @@
 3. [Types of Optimizers]()
 
 ## Integrations
-1. [PyTorch]()
-2. [Scikit-Learn]()
-3. [Tensorflow]()
+1. [LibOPF]()
+2. [PyTorch]()
+3. [Recogners]()
+4. [Scikit-Learn]()
+5. [Tensorflow]()
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/opytimizer/wiki/Contributors)
