@@ -1,1 +1,1 @@
-[`opytimizer`](https://github.com/gugarosa/opytimizer)© Copyright 2019 – Licensed by [MIT](https://github.com/gugarosa/opytimizer/blob/master/LICENSE)
+[`opytimizer`](https://github.com/gugarosa/opytimizer)© Copyright 2019 – Licensed by [GPL-3.0](https://github.com/gugarosa/opytimizer/blob/master/LICENSE)
