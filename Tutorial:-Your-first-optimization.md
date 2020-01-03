@@ -61,7 +61,7 @@ history = o.start()
 Notice that we have a history returning from the Opytimizer? It is optional! But hey, there is vital historical information from the optimization task, it might be important. So, let's see it!
 
 ```
-history.show()
+print(history)
 ```
 
 And there you go! Just sequentially put these instruction in a single file and run it. You can also get the file in ```examples/run_opytimizer.py```. Stay focus and you should be ready for everything.
