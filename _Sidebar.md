@@ -15,6 +15,6 @@
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/opytimizer/wiki/Contributors)
-2. [Frequently Asked Questions]()
+2. [Frequently Asked Questions](https://github.com/gugarosa/opytimizer/wiki/Frequently-Asked-Questions)
 3. [Testing](https://github.com/gugarosa/opytimizer/wiki/Testing)
 4. [To-Do](https://github.com/gugarosa/opytimizer/wiki/To-Do)
