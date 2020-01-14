@@ -2,7 +2,7 @@
 1. [Introduction](https://github.com/gugarosa/opytimizer/wiki)
 
 ## Code resources
-1. [Tutorial: Your first optimization]()
+1. [Tutorial: Your first optimization](https://github.com/gugarosa/opytimizer/wiki/Tutorial:-Your-first-optimization)
 2. [Snippets]()
 3. [Types of Optimizers]()
 
