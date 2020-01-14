@@ -7,11 +7,11 @@
 3. [Types of Optimizers](https://github.com/gugarosa/opytimizer/wiki/Types-of-Optimizers)
 
 ## Integrations
-1. [OPFython]()
-2. [PyTorch]()
-3. [Recogners]()
-4. [Scikit-Learn]()
-5. [Tensorflow]()
+1. [OPFython](https://github.com/gugarosa/opytimizer/wiki/OPFython)
+2. [PyTorch](https://github.com/gugarosa/opytimizer/wiki/PyTorch)
+3. [Recogners](https://github.com/gugarosa/opytimizer/wiki/Recogners)
+4. [Scikit-Learn](https://github.com/gugarosa/opytimizer/wiki/Scikit-Learn)
+5. [Tensorflow](https://github.com/gugarosa/opytimizer/wiki/Tensorflow)
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/opytimizer/wiki/Contributors)
