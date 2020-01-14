@@ -7,7 +7,7 @@
 3. [Types of Optimizers]()
 
 ## Integrations
-1. [LibOPF]()
+1. [OPFython]()
 2. [PyTorch]()
 3. [Recogners]()
 4. [Scikit-Learn]()
