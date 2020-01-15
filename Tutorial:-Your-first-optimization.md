@@ -64,4 +64,4 @@ Notice that we have a history returning from the Opytimizer? It is optional! Nev
 print(history)
 ```
 
-Moreover, there you go! Just sequentially put this instruction in a single file and run it. You can also get the file in ```examples/run_opytimizer.py```. Stay focus, and you should be ready for everything.
+Moreover, there you go! Just sequentially put this instruction in a single file and run it. You can also get the file in ```examples/applications/single_objective_optimization.py```. Stay focus, and you should be ready for everything.
