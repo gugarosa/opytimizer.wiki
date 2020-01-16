@@ -1,4 +1,4 @@
-### Artificial Bee Colony (ABC)
+### Artificial Bee Colony (ABC):
 
 D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization (2007). 
 
