@@ -15,7 +15,6 @@ First of all, let us define a random seed for experimental consistency.
 ```
 # Random seed for experimental consistency
 np.random.seed(0)
-
 ```
 
 Let us instantiate the first required class. We will need a search space to fit all of this stuff, right? We need the number of agents, number of variables, number of iterations, and lower and upper bound for each variable (they have to be a list of 'n_variables' size).
