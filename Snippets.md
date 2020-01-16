@@ -23,7 +23,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 ### Math
  * benchmarking_functions.py: A collection of several benchmarking functions that can be optimized;
  * calculate_hypercomplex_numbers.py: A how-to guide in using hypercomplex numbers;
- * general_functions.py: General purpose functions implemented to assist other methods;
+ * general_purpose.py: General purpose functions implemented to assist other methods;
  * generate_distributions.py: How-to generate distributions;
  * generate_random_numbers.py: How-to generate random numbers.
 
