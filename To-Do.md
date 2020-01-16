@@ -1,8 +1,8 @@
-### Functions
+## Functions
 1. Implement more ways to handle multi objective functions.
 
-### Math
+## Math
 1. Add more pre-defined benchmarking functions.
 
-### Visualization
+## Visualization
 1. Plot benchmarking functions by feeding some input.
