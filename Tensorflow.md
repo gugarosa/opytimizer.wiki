@@ -1,1 +1,3 @@
-...
+Opytimizer is easily integrated with other frameworks. One can integrate it with the Tensorflow package to work with machine learning algorithms and meta-heuristic optimization. We offer the following the pre-implemented scripts:
+
+ * 
