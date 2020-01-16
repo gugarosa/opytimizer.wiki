@@ -1,6 +1,10 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Opytimizer, we present code snippets in an attempt to fulfill everyone's needs.
 
 ### Applications
+ * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
+ * hyper_space_optimization.py: How-to optimize functions with hypercomplex numbers;
+ * multi_objective_optimization.py: How-to optimize multi-objective functions;
+ * single_objective_optimization.py: How-to optimize single-objective functions.
 
 ### Core
  * create_agent.py: Agent class creation;
@@ -24,6 +28,23 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * generate_random_numbers.py: How-to generate random numbers.
 
 ### Optimizers
+ * create_abc.py: Artificial Bee Colony;
+ * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
+ * create_ba.py: Bat Algorithm;
+ * create_bha.py: Black Hole Algorithm;
+ * create_cs.py: Cuckoo Search;
+ * create_fa.py: Firefly Algorithm;
+ * create_fpa.py: Flower Pollination Algorithm;
+ * create_gp.py: Genetic Programming;
+ * create_gsa.py: Gravitational Search Algorithm;
+ * create_hc.py: Hill Climbing;
+ * create_hs.py: Harmony Search;
+ * create_ihs.py: Improved Harmony Search;
+ * create_pso.py: Particle Swarm Optimization;
+ * create_rpso.py: Relativistic Particle Swarm Optimization;
+ * create_sa.py: Simulated Annealing;
+ * create_sca.py: Sine Cosine Algorithm;
+ * create_wca.py: Water Cycle Algorithm.
 
 ### Spaces
  * create_hyper_space.py: Hypercomplex numbers? The hyper Search Space offers the possibility of working with higher dimensions;
