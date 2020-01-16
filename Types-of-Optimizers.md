@@ -1,67 +1,67 @@
-### Artificial Bee Colony (ABC)
+## Artificial Bee Colony (ABC)
 
 D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization (2007). 
 
-### Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
+## Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
 
 A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing (2011).
 
-### Bat Algorithm (BA)
+## Bat Algorithm (BA)
 
 X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
 
-### Black Hole Algorithm (BHA)
+## Black Hole Algorithm (BHA)
 
 A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
 
-### Cuckoo Search (CS)
+## Cuckoo Search (CS)
 
 X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
 
-### Firefly Algorithm (FA)
+## Firefly Algorithm (FA)
 
 X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
 
-### Flower Pollination Algorithm (FPA)
+## Flower Pollination Algorithm (FPA)
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
 
-### Genetic Programming (GP)
+## Genetic Programming (GP)
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
 
-### Gravitational Search Algorithm (GSA)
+## Gravitational Search Algorithm (GSA)
 
 E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
 
-### Hill Climbing (HC)
+## Hill Climbing (HC)
 
 S. Skiena. The Algorithm Design Manual (2010).
 
-### Harmony Search (HS)
+## Harmony Search (HS)
 
 Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: Harmony search. Simulation (2001).
 
-### Improved Harmony Search (IHS)
+## Improved Harmony Search (IHS)
 
 M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied Mathematics and Computation (2007).
 
-### Particle Swarm Optimization (PSO)
+## Particle Swarm Optimization (PSO)
 
 J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
 
-### Relativistic Particle Swarm Optimization (RPSO)
+## Relativistic Particle Swarm Optimization (RPSO)
 
 M. Roder, G. H. de Rosa, L. A. Passos, A. L. D. Rossi and J. P. Papa. Harnessing Particle Swarm Optimization Through Relativistic Velocity. To be published (2020).
 
-### Simulated Annealing (SA)
+## Simulated Annealing (SA)
 
 A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approach to the structure analysis of crystals. Acta Crystallographica (1981).
 
-### Sine Cosine Algorithm (SCA)
+## Sine Cosine Algorithm (SCA)
 
 S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Knowledge-Based Systems (2016).
 
-### Water Cycle Algorithm (WCA)
+## Water Cycle Algorithm (WCA)
 
 H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures (2012).
