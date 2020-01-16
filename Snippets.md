@@ -1,33 +1,33 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Opytimizer, we present code snippets in an attempt to fulfill everyone's needs.
 
-### Applications
+## Applications
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
  * hyper_space_optimization.py: How-to optimize functions with hypercomplex numbers;
  * multi_objective_optimization.py: How-to optimize multi-objective functions;
  * single_objective_optimization.py: How-to optimize single-objective functions.
 
-### Core
+## Core
  * create_agent.py: Agent class creation;
  * create_function.py: Function class creation;
  * create_node.py: Node class creation, which is used for the tree-based Search Space.
 
-### Functions
+## Functions
 * create_weighted_function.py: Instead of working with single-objective optimization, one might need additional objectives.
 
-### Integrations
+## Integrations
  * OPFython: Our Optimum-Path forest implementation;
  * PyTorch: One of the best tensor-based machine learning packages;
  * Recogners: The machine learners package from Recogna's Laboratory;
  * Sklearn: The traditional machine learning package, known as Scikit-Learn.
 
-### Math
+## Math
  * benchmarking_functions.py: A collection of several benchmarking functions that can be optimized;
  * calculate_hypercomplex_numbers.py: A how-to guide in using hypercomplex numbers;
  * general_purpose.py: General purpose functions implemented to assist other methods;
  * generate_distributions.py: How-to generate distributions;
  * generate_random_numbers.py: How-to generate random numbers.
 
-### Optimizers
+## Optimizers
  * create_abc.py: Artificial Bee Colony;
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
  * create_ba.py: Bat Algorithm;
@@ -46,14 +46,14 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_sca.py: Sine Cosine Algorithm;
  * create_wca.py: Water Cycle Algorithm.
 
-### Spaces
+## Spaces
  * create_hyper_space.py: Hypercomplex numbers? The hyper Search Space offers the possibility of working with higher dimensions;
  * create_search_space.py: The traditional creation of the Search Space, which will be used for almost all techniques;
  * create_tree_space.py: A tree-based Search Space that guides the Genetic Programming.
 
-### Utils
+## Utils
  * load_history.py: A follow-up script to load History objects;
  * load_mnist.py: One might need loading additional datasets to fulfill the integrations' scripts.
 
-### Visualization
+## Visualization
  * convergence_plots.py: A helper that will guide you in loading a History object and creating a convergence plot of it.
