@@ -13,9 +13,3 @@ Algorithms, Optimizers, Integrations? We will always need more and more. Why don
 * Douglas Rodrigues
 
 * Luiz Felix
-
-## Advisor
-
-An idea begins from somewhere. Furthermore, we get inspired by that.
-
-* João Paulo Papa
