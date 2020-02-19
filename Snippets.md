@@ -1,6 +1,7 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Opytimizer, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+ * constrained_single_objective_optimization.py: How-to optimize constrained single-objective functions;
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
  * hyper_space_optimization.py: How-to optimize functions with hypercomplex numbers;
  * multi_objective_optimization.py: How-to optimize multi-objective functions;
