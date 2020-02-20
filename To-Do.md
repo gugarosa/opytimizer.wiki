@@ -3,6 +3,3 @@
 
 ## Math
  * Add more pre-defined benchmarking functions.
-
-## Visualization
- * Plot benchmarking functions by feeding some input.
