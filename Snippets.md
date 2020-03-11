@@ -16,10 +16,12 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 * create_weighted_function.py: Instead of working with single-objective optimization, one might need additional objectives.
 
 ## Integrations
+ * Learnergy: Energy-based machine learning algorithms;
+ * NALP: Natural Adversarial Language Processing architectures;
  * OPFython: Our Optimum-Path forest implementation;
  * PyTorch: One of the best tensor-based machine learning packages;
- * Recogners: The machine learners package from Recogna's Laboratory;
- * Sklearn: The traditional machine learning package, known as Scikit-Learn.
+ * Sklearn: The traditional machine learning package, known as Scikit-Learn;
+ * Tensorflow: Another renowed tensor-based machine learning package.
 
 ## Math
  * benchmarking_functions.py: A collection of several benchmarking functions that can be optimized;
