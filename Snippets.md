@@ -59,4 +59,5 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * load_mnist.py: One might need loading additional datasets to fulfill the integrations' scripts.
 
 ## Visualization
- * convergence_plots.py: A helper that will guide you in loading a History object and creating a convergence plot of it.
+ * convergence_plots.py: A helper that will guide you in loading a History object and creating a convergence plot of it;
+ * function_surface_plotting.py: Creates a 3-D plot from an objective function.
