@@ -3,6 +3,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 ## Applications
  * constrained_single_objective_optimization.py: How-to optimize constrained single-objective functions;
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
+ * grid_search_optimization.py: How-to optimize functions with Grid Search;
  * hyper_space_optimization.py: How-to optimize functions with hypercomplex numbers;
  * multi_objective_optimization.py: How-to optimize multi-objective functions;
  * single_objective_optimization.py: How-to optimize single-objective functions.
@@ -39,6 +40,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_fa.py: Firefly Algorithm;
  * create_fpa.py: Flower Pollination Algorithm;
  * create_gp.py: Genetic Programming;
+ * create_gs.py: Grid Search;
  * create_gsa.py: Gravitational Search Algorithm;
  * create_hc.py: Hill Climbing;
  * create_hs.py: Harmony Search;
@@ -50,6 +52,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_wca.py: Water Cycle Algorithm.
 
 ## Spaces
+ * create_grid_space.py: A custom Search Space based on a grid, which uses only one agent to evaluate all windows inside a desired grid;
  * create_hyper_space.py: Hypercomplex numbers? The hyper Search Space offers the possibility of working with higher dimensions;
  * create_search_space.py: The traditional creation of the Search Space, which will be used for almost all techniques;
  * create_tree_space.py: A tree-based Search Space that guides the Genetic Programming.
