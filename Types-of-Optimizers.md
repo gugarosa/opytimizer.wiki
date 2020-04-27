@@ -34,6 +34,10 @@ J. Koza. Genetic programming: On the programming of computers by means of natura
 
 E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
 
+## Grid Search (GS)
+
+J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
+
 ## Hill Climbing (HC)
 
 S. Skiena. The Algorithm Design Manual (2010).
