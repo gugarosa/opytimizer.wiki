@@ -46,6 +46,10 @@ Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algori
 
 M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied Mathematics and Computation (2007).
 
+## Invasive Weed Optimization (IWO)
+
+A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired from weed colonization. Ecological informatics (2006).
+
 ## Particle Swarm Optimization (PSO)
 
 J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
@@ -61,6 +65,10 @@ A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approac
 ## Sine Cosine Algorithm (SCA)
 
 S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Knowledge-Based Systems (2016).
+
+## Social Ski-Driver (SSD)
+
+A. Tharwat and T. Gabel. Parameters optimization of support vector machines for imbalanced data using social ski driver algorithm. Neural Computing and Applications (2019).
 
 ## Water Cycle Algorithm (WCA)
 
