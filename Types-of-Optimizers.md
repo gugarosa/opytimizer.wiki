@@ -2,6 +2,10 @@
 
 D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization (2007). 
 
+## Artificial Ecosystem-based Optimization (AEO)
+
+W. Zhao, L. Wang, and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
+
 ## Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
 
 A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing (2011).
