@@ -34,6 +34,10 @@ X.-S. Yang. Flower pollination algorithm for global optimization. International 
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
 
+## Germinal Center Optimization (GCO)
+
+C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
+
 ## Gravitational Search Algorithm (GSA)
 
 E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
