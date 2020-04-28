@@ -62,6 +62,10 @@ M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm
 
 A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired from weed colonization. Ecological informatics (2006).
 
+## Manta Ray Foraging Optimization (MRFO)
+
+W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
+
 ## Particle Swarm Optimization (PSO)
 
 J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
