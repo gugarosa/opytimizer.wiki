@@ -18,6 +18,10 @@ X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperat
 
 A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
 
+## Cross-Entropy Method (CEM)
+
+R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. European Journal of Operations Research (1997).
+
 ## Cuckoo Search (CS)
 
 X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
