@@ -30,21 +30,21 @@ X.-S. Yang. Firefly algorithms for multimodal optimization. International sympos
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
 
-## Genetic Programming (GP)
-
-J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
-
 ## Germinal Center Optimization (GCO)
 
 C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
 
-## Gravitational Search Algorithm (GSA)
+## Genetic Programming (GP)
 
-E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
+J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
 
 ## Grid Search (GS)
 
 J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
+
+## Gravitational Search Algorithm (GSA)
+
+E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
 
 ## Hill Climbing (HC)
 
