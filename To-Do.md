@@ -1,2 +1,7 @@
-## Functions
- * Implement more ways to handle multi objective functions.
+## Tests
+ * AEO
+ * CEM
+ * GCO
+ * IWO
+ * MRFO
+ * SSD
