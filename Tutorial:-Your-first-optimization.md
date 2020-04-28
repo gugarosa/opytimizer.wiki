@@ -6,7 +6,7 @@ import numpy as np
 from opytimizer import Opytimizer
 from opytimizer.core.function import Function
 from opytimizer.math import benchmark
-from opytimizer.optimizers.fa import FA
+from opytimizer.optimizers.swarm.fa import FA
 from opytimizer.spaces.search import SearchSpace
 ```
 
