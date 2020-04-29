@@ -26,6 +26,10 @@ R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. E
 
 X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
 
+## Differential Evolution (DE)
+
+R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
+
 ## Firefly Algorithm (FA)
 
 X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
