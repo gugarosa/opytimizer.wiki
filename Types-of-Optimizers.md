@@ -32,7 +32,11 @@ R. Storn. On the usage of differential evolution for function optimization. Proc
 
 ## Evolutionary Programming (EP)
 
-L. J. Fogel. The Future of Evolutionary Programming. Proceedings of the Conference on Signals, Systems and Computers (1990).
+D. B. Fogel. Evolutionary computation: toward a new philosophy of machine intelligence. Vol. 1. John Wiley & Sons (2006).
+
+## Evolution Strategies (ES)
+
+T. Bäck and H.–P. Schwefel. An Overview of Evolutionary Algorithms for Parameter Optimization. Evolutionary Computation (1993).
 
 ## Firefly Algorithm (FA)
 
