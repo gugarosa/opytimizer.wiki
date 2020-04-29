@@ -30,6 +30,10 @@ X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Natu
 
 R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
 
+## Evolutionary Programming (EP)
+
+L. J. Fogel. The Future of Evolutionary Programming. Proceedings of the Conference on Signals, Systems and Computers (1990).
+
 ## Firefly Algorithm (FA)
 
 X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
