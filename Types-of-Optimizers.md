@@ -46,13 +46,17 @@ X.-S. Yang. Firefly algorithms for multimodal optimization. International sympos
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
 
-## Germinal Center Optimization (GCO)
+## Genetic Algorithm (GA)
 
-C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
+M. Mitchell. An introduction to genetic algorithms. MIT Press (1998).
 
 ## Genetic Programming (GP)
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
+
+## Germinal Center Optimization (GCO)
+
+C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
 
 ## Grid Search (GS)
 
