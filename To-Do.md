@@ -8,4 +8,5 @@
  * GCO
  * IWO
  * MRFO
+ * SBO
  * SSD
