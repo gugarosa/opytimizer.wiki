@@ -1,6 +1,7 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Opytimizer, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+ * boolean_optimization.py: How-to optimize boolean functions;
  * constrained_single_objective_optimization.py: How-to optimize constrained single-objective functions;
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
  * grid_search_optimization.py: How-to optimize functions with Grid Search;
@@ -32,26 +33,46 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * generate_random_numbers.py: How-to generate random numbers.
 
 ## Optimizers
+
+### Evolutionary
+ * create_de.py: Differential Evolution;
+ * create_ep.py: Evolutionary Programming;
+ * create_es.py: Evolution Strategies;
+ * create_ga.py: Genetic Algorithm;
+ * create_gp.py: Genetic Programming;
+ * create_hs.py: Harmony Search;
+ * create_ihs.py: Improved Harmony Search;
+ * create_iwo.py: Invasive Weed Optimization.
+
+### Misc
+ * create_cem.py: Cross-Entropy Method;
+ * create_gs.py: Grid Search;
+ * create_hc.py: Hill Climbing.
+
+### Population
+ * create_aeo.py: Artificial Ecosystem-based Optimization;
+ * create_gco.py: Germinal Center Optimization.
+
+### Science
+
+### Social
+ * create_ssd.py: Social Ski-Driver.
+
+### Swarm
  * create_abc.py: Artificial Bee Colony;
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
  * create_ba.py: Bat Algorithm;
- * create_bha.py: Black Hole Algorithm;
  * create_cs.py: Cuckoo Search;
  * create_fa.py: Firefly Algorithm;
  * create_fpa.py: Flower Pollination Algorithm;
- * create_gp.py: Genetic Programming;
- * create_gs.py: Grid Search;
- * create_gsa.py: Gravitational Search Algorithm;
- * create_hc.py: Hill Climbing;
- * create_hs.py: Harmony Search;
- * create_ihs.py: Improved Harmony Search;
+ * create_mrfo.py: Manta Ray Foraging Optimization;
  * create_pso.py: Particle Swarm Optimization;
  * create_rpso.py: Relativistic Particle Swarm Optimization;
- * create_sa.py: Simulated Annealing;
- * create_sca.py: Sine Cosine Algorithm;
- * create_wca.py: Water Cycle Algorithm.
+ * create_sbo.py: Satin Bowerbird Optimization;
+ * create_sca.py: Sine Cosine Algorithm.
 
 ## Spaces
+ * create_boolean_space.py: A boolean-based Search Space used to guide boolean-based objective functions;
  * create_grid_space.py: A custom Search Space based on a grid, which uses only one agent to evaluate all windows inside a desired grid;
  * create_hyper_space.py: Hypercomplex numbers? The hyper Search Space offers the possibility of working with higher dimensions;
  * create_search_space.py: The traditional creation of the Search Space, which will be used for almost all techniques;
