@@ -34,6 +34,9 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ## Optimizers
 
+### Boolean
+ * create_bpso.py: Boolean Particle Swarm Optimization.
+
 ### Evolutionary
  * create_de.py: Differential Evolution;
  * create_ep.py: Evolutionary Programming;
