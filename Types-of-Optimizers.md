@@ -58,7 +58,7 @@ J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Jour
 
 S. Skiena. The Algorithm Design Manual (2010).
 
-# Populational
+# Populational-based
 
 ## Artificial Ecosystem-based Optimization (AEO)
 
@@ -98,7 +98,7 @@ H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method
 
 Z. Bayraktar, et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
 
-# Swarm
+# Swarm-based
 
 ## Artificial Bee Colony (ABC)
 
