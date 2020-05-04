@@ -113,3 +113,7 @@ A. Tharwat and T. Gabel. Parameters optimization of support vector machines for 
 ## Water Cycle Algorithm (WCA)
 
 H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures (2012).
+
+## Wind Driven Optimization (WDO)
+
+Z. Bayraktar, et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
