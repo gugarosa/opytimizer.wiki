@@ -1,38 +1,14 @@
-## Artificial Bee Colony (ABC)
+# Boolean
 
-D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization (2007). 
+## Boolean Particle Swarm Optimization (bPSO)
 
-## Artificial Ecosystem-based Optimization (AEO)
+F. Afshinmanesh, A. Marandi and A. Rahimi-Kian. A Novel Binary Particle Swarm Optimization Method Using Artificial Immune System. IEEE International Conference on Smart Technologies (2005). 
 
-W. Zhao, L. Wang, and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
-
-## Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
-
-A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing (2011).
-
-## Bat Algorithm (BA)
-
-X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
-
-## Black Hole (BH)
-
-A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
-
-## Cross-Entropy Method (CEM)
-
-R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. European Journal of Operations Research (1997).
-
-## Cuckoo Search (CS)
-
-X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
+# Evolutionary
 
 ## Differential Evolution (DE)
 
 R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
-
-## Eletromagnetic Field Optimization (EFO)
-
-H. Abedinpourshotorban, et al. Electromagnetic field optimization: A physics-inspired metaheuristic optimization algorithm. Swarm and Evolutionary Computation (2016).
 
 ## Evolutionary Programming (EP)
 
@@ -42,14 +18,6 @@ D. B. Fogel. Evolutionary computation: toward a new philosophy of machine intell
 
 T. Bäck and H.–P. Schwefel. An Overview of Evolutionary Algorithms for Parameter Optimization. Evolutionary Computation (1993).
 
-## Firefly Algorithm (FA)
-
-X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
-
-## Flower Pollination Algorithm (FPA)
-
-X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
-
 ## Genetic Algorithm (GA)
 
 M. Mitchell. An introduction to genetic algorithms. MIT Press (1998).
@@ -57,22 +25,6 @@ M. Mitchell. An introduction to genetic algorithms. MIT Press (1998).
 ## Genetic Programming (GP)
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
-
-## Germinal Center Optimization (GCO)
-
-C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
-
-## Grid Search (GS)
-
-J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
-
-## Gravitational Search Algorithm (GSA)
-
-E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
-
-## Hill Climbing (HC)
-
-S. Skiena. The Algorithm Design Manual (2010).
 
 ## Harmony Search (HS)
 
@@ -86,13 +38,95 @@ M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm
 
 A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired from weed colonization. Ecological informatics (2006).
 
-## Manta Ray Foraging Optimization (MRFO)
+# Human Social Behavior
 
-W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
+## Social Ski-Driver (SSD)
+
+A. Tharwat and T. Gabel. Parameters optimization of support vector machines for imbalanced data using social ski driver algorithm. Neural Computing and Applications (2019).
+
+# Miscellaneous
+
+## Cross-Entropy Method (CEM)
+
+R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. European Journal of Operations Research (1997).
+
+## Grid Search (GS)
+
+J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
+
+## Hill Climbing (HC)
+
+S. Skiena. The Algorithm Design Manual (2010).
+
+# Populational
+
+## Artificial Ecosystem-based Optimization (AEO)
+
+W. Zhao, L. Wang, and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
+
+## Germinal Center Optimization (GCO)
+
+C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
+
+# Science (Physics and Chemistry)
+
+## Black Hole (BH)
+
+A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
+
+## Eletromagnetic Field Optimization (EFO)
+
+H. Abedinpourshotorban, et al. Electromagnetic field optimization: A physics-inspired metaheuristic optimization algorithm. Swarm and Evolutionary Computation (2016).
+
+## Gravitational Search Algorithm (GSA)
+
+E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
 
 ## Multi-Verse Optimizer (MVO)
 
 S. Mirjalili, S. M. Mirjalili and A. Hatamlou. Multi-verse optimizer: a nature-inspired algorithm for global optimization. Neural Computing and Applications (2016).
+
+## Simulated Annealing (SA)
+
+A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approach to the structure analysis of crystals. Acta Crystallographica (1981).
+
+## Water Cycle Algorithm (WCA)
+
+H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures (2012).
+
+## Wind Driven Optimization (WDO)
+
+Z. Bayraktar, et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
+
+# Swarm
+
+## Artificial Bee Colony (ABC)
+
+D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization (2007). 
+
+## Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
+
+A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing (2011).
+
+## Bat Algorithm (BA)
+
+X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
+
+## Cuckoo Search (CS)
+
+X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
+
+## Firefly Algorithm (FA)
+
+X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
+
+## Flower Pollination Algorithm (FPA)
+
+X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
+
+## Manta Ray Foraging Optimization (MRFO)
+
+W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
 
 ## Particle Swarm Optimization (PSO)
 
@@ -102,10 +136,6 @@ J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligen
 
 M. Roder, G. H. de Rosa, L. A. Passos, A. L. D. Rossi and J. P. Papa. Harnessing Particle Swarm Optimization Through Relativistic Velocity. Accepted for publication at IEEE Congress on Evolutionary Computation (2020).
 
-## Simulated Annealing (SA)
-
-A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approach to the structure analysis of crystals. Acta Crystallographica (1981).
-
 ## Satin Bowerbird Optimization (SBO)
 
 S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimization algorithm to optimize ANFIS for software development effort estimation. Engineering Applications of Artificial Intelligence (2017).
@@ -113,15 +143,3 @@ S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimizati
 ## Sine Cosine Algorithm (SCA)
 
 S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Knowledge-Based Systems (2016).
-
-## Social Ski-Driver (SSD)
-
-A. Tharwat and T. Gabel. Parameters optimization of support vector machines for imbalanced data using social ski driver algorithm. Neural Computing and Applications (2019).
-
-## Water Cycle Algorithm (WCA)
-
-H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures (2012).
-
-## Wind Driven Optimization (WDO)
-
-Z. Bayraktar, et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
