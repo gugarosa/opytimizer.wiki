@@ -14,7 +14,7 @@ A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimiza
 
 X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
 
-## Black Hole Algorithm (BHA)
+## Black Hole (BH)
 
 A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
 
