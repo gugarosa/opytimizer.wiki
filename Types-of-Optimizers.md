@@ -86,6 +86,10 @@ A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired 
 
 W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
 
+## Multi-Verse Optimizer (MVO)
+
+S. Mirjalili, S. M. Mirjalili and A. Hatamlou. Multi-verse optimizer: a nature-inspired algorithm for global optimization. Neural Computing and Applications (2016).
+
 ## Particle Swarm Optimization (PSO)
 
 J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
