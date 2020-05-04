@@ -54,6 +54,13 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_gco.py: Germinal Center Optimization.
 
 ### Science
+ * create_bh.py: Black Hole;
+ * create_efo.py: Eletromagnetic Field Optimization;
+ * create_gsa.py: Gravitational Search Algorithm;
+ * create_mvo.py: Multi-Verse Optimizer;
+ * create_sa.py: Simulated Annealing;
+ * create_wca.py: Water Cycle Algorithm;
+ * create_wdo.py: Wind Driven Optimization.
 
 ### Social
  * create_ssd.py: Social Ski-Driver.
