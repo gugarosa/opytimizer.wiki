@@ -30,6 +30,10 @@ X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Natu
 
 R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
 
+## Eletromagnetic Field Optimization (EFO)
+
+H. Abedinpourshotorban, et al. Electromagnetic field optimization: A physics-inspired metaheuristic optimization algorithm. Swarm and Evolutionary Computation (2016).
+
 ## Evolutionary Programming (EP)
 
 D. B. Fogel. Evolutionary computation: toward a new philosophy of machine intelligence. Vol. 1. John Wiley & Sons (2006).
