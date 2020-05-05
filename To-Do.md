@@ -13,4 +13,4 @@
  * SBO
  * SSD
  * WDO
- * bPSO
+ * BPSO
