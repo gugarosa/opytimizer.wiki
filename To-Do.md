@@ -1,6 +1,5 @@
 ## Tests
  * AEO
- * CEM
  * GA
  * GCO
  * IWO
