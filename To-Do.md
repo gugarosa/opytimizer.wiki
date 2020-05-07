@@ -4,4 +4,3 @@
  * GCO
  * IWO
  * MRFO
- * BPSO
