@@ -1,11 +1,8 @@
 ## Tests
  * AEO
  * CEM
- * EFO
  * GA
  * GCO
  * IWO
  * MRFO
- * MVO
- * WDO
  * BPSO
