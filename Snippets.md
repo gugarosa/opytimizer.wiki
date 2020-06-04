@@ -72,6 +72,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_abc.py: Artificial Bee Colony;
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
  * create_ba.py: Bat Algorithm;
+ * create_bwo.py: Black Widow Optimization;
  * create_cs.py: Cuckoo Search;
  * create_fa.py: Firefly Algorithm;
  * create_fpa.py: Flower Pollination Algorithm;
