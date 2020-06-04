@@ -112,6 +112,10 @@ A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimiza
 
 X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
 
+## Black Widow Optimization (BWO)
+
+V. Hayyolalam and A. Kazem. Black Widow Optimization Algorithm: A novel meta-heuristic approach for solving engineering optimization problems. Engineering Applications of Artificial Intelligence (2020). 
+
 ## Cuckoo Search (CS)
 
 X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
