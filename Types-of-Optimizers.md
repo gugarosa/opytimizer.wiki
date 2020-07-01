@@ -4,6 +4,10 @@
 
 F. Afshinmanesh, A. Marandi and A. Rahimi-Kian. A Novel Binary Particle Swarm Optimization Method Using Artificial Immune System. IEEE International Conference on Smart Technologies (2005). 
 
+## Univariate Marginal Distribution Algorithm (UDMA)
+
+M. Pelikan and M. Heinz. Marginal distributions in evolutionary algorithms. Proceedings of the International Conference on Genetic Algorithms Mendel (1998).
+
 # Evolutionary
 
 ## Differential Evolution (DE)
