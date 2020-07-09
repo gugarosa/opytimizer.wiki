@@ -144,13 +144,13 @@ J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligen
 
 M. Roder, G. H. de Rosa, L. A. Passos, A. L. D. Rossi and J. P. Papa. Harnessing Particle Swarm Optimization Through Relativistic Velocity. Accepted for publication at IEEE Congress on Evolutionary Computation (2020).
 
-## Satin Bowerbird Optimization (SBO)
-
-S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimization algorithm to optimize ANFIS for software development effort estimation. Engineering Applications of Artificial Intelligence (2017).
-
 ## Self-Adaptive Velocity Particle Swarm Optimization (SAVPSO)
 
 H. Lu and W. Chen. Self-adaptive velocity particle swarm optimization for solving constrained optimization problems. Journal of global optimization (2008).
+
+## Satin Bowerbird Optimization (SBO)
+
+S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimization algorithm to optimize ANFIS for software development effort estimation. Engineering Applications of Artificial Intelligence (2017).
 
 ## Sine Cosine Algorithm (SCA)
 
