@@ -1,5 +1,9 @@
 # Boolean
 
+## Boolean Manta Ray Foraging Optimization (BMRFO)
+
+Not yet published.
+
 ## Boolean Particle Swarm Optimization (BPSO)
 
 F. Afshinmanesh, A. Marandi and A. Rahimi-Kian. A Novel Binary Particle Swarm Optimization Method Using Artificial Immune System. IEEE International Conference on Smart Technologies (2005). 
