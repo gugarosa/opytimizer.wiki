@@ -155,3 +155,7 @@ S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimizati
 ## Sine Cosine Algorithm (SCA)
 
 S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Knowledge-Based Systems (2016).
+
+## Vertical Particle Swarm Optimization (VPSO)
+
+W.-P. Yang. Vertical particle swarm optimization algorithm and its application in soft-sensor modeling. International Conference on Machine Learning and Cybernetics (2007).
