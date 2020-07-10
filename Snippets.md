@@ -35,6 +35,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 ## Optimizers
 
 ### Boolean
+ * create_bmrfo.py: Boolean Manta Ray Foraging Optimization;
  * create_bpso.py: Boolean Particle Swarm Optimization;
  * create_udma.py: Univariate Marginal Distribution Algorithm.
 
