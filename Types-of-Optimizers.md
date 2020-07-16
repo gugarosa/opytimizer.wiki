@@ -136,6 +136,10 @@ X.-S. Yang. Firefly algorithms for multimodal optimization. International sympos
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
 
+## Krill Herd (KH)
+
+A. Gandomi and A. Alavi. Krill herd: A new bio-inspired optimization algorithm. Communications in Nonlinear Science and Numerical Simulation (2012).
+
 ## Manta Ray Foraging Optimization (MRFO)
 
 W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
