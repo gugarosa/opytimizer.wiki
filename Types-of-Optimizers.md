@@ -2,7 +2,7 @@
 
 ## Boolean Manta Ray Foraging Optimization (BMRFO)
 
-Not yet published.
+Publication pending.
 
 ## Boolean Particle Swarm Optimization (BPSO)
 
