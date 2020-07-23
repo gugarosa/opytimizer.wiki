@@ -2,11 +2,11 @@ Every code starts with some imports, correct?
 
 ```
 import numpy as np
+from opytimark.markers.n_dimensional import Sphere
 
 from opytimizer import Opytimizer
 from opytimizer.core.function import Function
-from opytimizer.math import benchmark
-from opytimizer.optimizers.swarm.fa import FA
+from opytimizer.optimizers.swarm.pso import PSO
 from opytimizer.spaces.search import SearchSpace
 ```
 
@@ -45,20 +45,20 @@ Remember that every optimizer might have some initialization parameters.
 ```
 # Hyperparameters for the optimizer
 hyperparams = {
-    'alpha': 0.5,
-    'beta': 0.2,
-    'gamma': 1.0
+    'w': 0.7,
+    'c1': 1.7,
+    'c2': 1.7
 }
 
-# Creating FA's optimizer
-p = FA(hyperparams=hyperparams)
+# Creating PSO's optimizer
+p = PSO(hyperparams=hyperparams)
 ```
 
-We want to optimize things, right? So you can define whatever your desires are. In this case, we will use a simple x^2, where x is a vector of n variables, pre-loaded from the benchmarking package. With an objective function, we can create a Function class.
+We want to optimize things, right? So you can define whatever your desires are. In this case, we will use a simple x^2, where x is a vector of n variables, pre-loaded from the `opytimark` package. With an objective function, we can create a Function class.
 
 ```
 # Creating Function's object
-f = Function(pointer=benchmark.sphere)
+f = Function(pointer=Sphere())
 ```
 
 Finally, we can plug everything into your tasker, Opytimizer. With this class in hand, send a start command to initiate the optimization smoothly.
