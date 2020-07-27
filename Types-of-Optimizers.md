@@ -10,7 +10,7 @@ F. Afshinmanesh, A. Marandi and A. Rahimi-Kian. A Novel Binary Particle Swarm Op
 
 ## Univariate Marginal Distribution Algorithm (UDMA)
 
-M. Pelikan and M. Heinz. Marginal distributions in evolutionary algorithms. Proceedings of the International Conference on Genetic Algorithms Mendel (1998).
+H. Mühlenbein. The equation for response to selection and its use for prediction. Evolutionary Computation (1997).
 
 # Evolutionary
 
