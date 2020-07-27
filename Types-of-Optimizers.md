@@ -20,7 +20,7 @@ R. Storn. On the usage of differential evolution for function optimization. Proc
 
 ## Evolutionary Programming (EP)
 
-D. B. Fogel. Evolutionary computation: toward a new philosophy of machine intelligence. Vol. 1. John Wiley & Sons (2006).
+A. E. Eiben, J. E. Smith. Introduction to Evolutionary Computing. Natural Computing Series (2013).
 
 ## Evolution Strategies (ES)
 
