@@ -8,7 +8,7 @@ Publication pending.
 
 F. Afshinmanesh, A. Marandi and A. Rahimi-Kian. A Novel Binary Particle Swarm Optimization Method Using Artificial Immune System. IEEE International Conference on Smart Technologies (2005). 
 
-## Univariate Marginal Distribution Algorithm (UDMA)
+## Univariate Marginal Distribution Algorithm (UMDA)
 
 H. Mühlenbein. The equation for response to selection and its use for prediction. Evolutionary Computation (1997).
 
