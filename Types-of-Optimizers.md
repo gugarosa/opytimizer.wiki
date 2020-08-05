@@ -30,6 +30,10 @@ T. Bäck and H.–P. Schwefel. An Overview of Evolutionary Algorithms for Parame
 
 M. Mitchell. An introduction to genetic algorithms. MIT Press (1998).
 
+## Global-Best Harmony Search (GHS)
+
+M. Omran and M. Mahdavi. Global-best harmony search. Applied Mathematics and Computation (2008).
+
 ## Genetic Programming (GP)
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
@@ -45,6 +49,10 @@ M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm
 ## Invasive Weed Optimization (IWO)
 
 A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired from weed colonization. Ecological informatics (2006).
+
+## Self-Adaptive Global-Best Harmony Search (SGHS)
+
+Q.-K. Pan, P. Suganthan, M. Tasgetiren, J. Liang. A self-adaptive global best harmony search algorithm for continuous optimization problems. Applied Mathematics and Computation (2010). 
 
 # Human Social Behavior
 
