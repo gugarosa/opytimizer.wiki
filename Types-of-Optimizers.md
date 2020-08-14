@@ -36,7 +36,7 @@ M. Omran and M. Mahdavi. Global-best harmony search. Applied Mathematics and Com
 
 ## Generalized Opposition Global-Best Harmony Search (GOGHS)
 
-Z. Guo, S. Wang, X. Yue, H. Yang. Global harmony search with generalized opposition-based learning. Soft Computing (2017).
+Z. Guo, S. Wang, X. Yue and H. Yang. Global harmony search with generalized opposition-based learning. Soft Computing (2017).
 
 M. Omran and M. Mahdavi. Global-best harmony search. Applied Mathematics and Computation (2008).
 
