@@ -34,6 +34,12 @@ M. Mitchell. An introduction to genetic algorithms. MIT Press (1998).
 
 M. Omran and M. Mahdavi. Global-best harmony search. Applied Mathematics and Computation (2008).
 
+## Generalized Opposition Global-Best Harmony Search (GOGHS)
+
+Z. Guo, S. Wang, X. Yue, H. Yang. Global harmony search with generalized opposition-based learning. Soft Computing (2017).
+
+M. Omran and M. Mahdavi. Global-best harmony search. Applied Mathematics and Computation (2008).
+
 ## Genetic Programming (GP)
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
