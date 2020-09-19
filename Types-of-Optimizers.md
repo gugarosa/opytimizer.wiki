@@ -181,3 +181,7 @@ S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Kn
 ## Vertical Particle Swarm Optimization (VPSO)
 
 W.-P. Yang. Vertical particle swarm optimization algorithm and its application in soft-sensor modeling. International Conference on Machine Learning and Cybernetics (2007).
+
+## Whale Optimization Algorithm (WOA)
+
+S. Mirjalli, A. Lewis. The Whale Optimization Algorithm. Advances in Engineering Software (2016).
