@@ -85,7 +85,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_savpso.py: Self-Adaptive Velocity Particle Swarm Optimization;
  * create_sbo.py: Satin Bowerbird Optimization;
  * create_sca.py: Sine Cosine Algorithm;
- * create_vpso.py: Vertical Particle Swarm Optimization.
+ * create_vpso.py: Vertical Particle Swarm Optimization;
+ * create_woa.py: Whale Optimization Algorithm.
 
 ## Spaces
  * create_boolean_space.py: A boolean-based Search Space used to guide boolean-based objective functions;
