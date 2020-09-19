@@ -184,4 +184,4 @@ W.-P. Yang. Vertical particle swarm optimization algorithm and its application i
 
 ## Whale Optimization Algorithm (WOA)
 
-S. Mirjalli, A. Lewis. The Whale Optimization Algorithm. Advances in Engineering Software (2016).
+S. Mirjalli and A. Lewis. The Whale Optimization Algorithm. Advances in Engineering Software (2016).
