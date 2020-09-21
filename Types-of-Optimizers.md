@@ -250,7 +250,7 @@ J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligen
 
 ## Relativistic Particle Swarm Optimization (RPSO)
 
-M. Roder, G. H. de Rosa, L. A. Passos, A. L. D. Rossi and J. P. Papa. Harnessing Particle Swarm Optimization Through Relativistic Velocity. 2020 IEEE Congress on Evolutionary Computation (CEC).
+M. Roder, G. H. de Rosa, L. A. Passos, A. L. D. Rossi and J. P. Papa. Harnessing Particle Swarm Optimization Through Relativistic Velocity. IEEE Congress on Evolutionary Computation (2020).
 
 ## Self-Adaptive Velocity Particle Swarm Optimization (SAVPSO)
 
