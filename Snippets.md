@@ -40,23 +40,34 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_udma.py: Univariate Marginal Distribution Algorithm.
 
 ### Evolutionary
+ * create_bsoa.py: Backtracking Search Optimization Algorithm;
+ * create_cro.py: Coral Reefs Optimization;
  * create_de.py: Differential Evolution;
  * create_ep.py: Evolutionary Programming;
  * create_es.py: Evolution Strategies;
+ * create_foa.py: Forest Optimization Algorithm;
  * create_ga.py: Genetic Algorithm;
  * create_gp.py: Genetic Programming;
  * create_hs.py: Harmony Search;
  * create_ihs.py: Improved Harmony Search;
- * create_iwo.py: Invasive Weed Optimization.
+ * create_iwo.py: Invasive Weed Optimization;
+ * create_rra.py: Runner-Root Algorithm.
 
 ### Misc
  * create_cem.py: Cross-Entropy Method;
+ * create_doa.py: Darcy Optimization Algorithm;
  * create_gs.py: Grid Search;
  * create_hc.py: Hill Climbing.
 
 ### Population
  * create_aeo.py: Artificial Ecosystem-based Optimization;
- * create_gco.py: Germinal Center Optimization.
+ * create_coa.py: Coyote Optimization Algorithm;
+ * create_epo.py: Emperor Penguin Optimizer;
+ * create_gco.py: Germinal Center Optimization;
+ * create_gwo.py: Grey Wolf Optimizer;
+ * create_hho.py: Harris Hawks Optimization;
+ * create_loa.py: Lion Optimization Algorithm;
+ * create_ppa.py: Parasitism-Predation Algorithm.
 
 ### Science
  * create_bh.py: Black Hole;
