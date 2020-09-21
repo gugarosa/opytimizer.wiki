@@ -80,6 +80,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_fpa.py: Flower Pollination Algorithm;
  * create_kh.py: Krill Herd;
  * create_mrfo.py: Manta Ray Foraging Optimization;
+ * create_pio.py: Pigeon-Inspired Optimization;
  * create_pso.py: Particle Swarm Optimization;
  * create_rpso.py: Relativistic Particle Swarm Optimization;
  * create_savpso.py: Self-Adaptive Velocity Particle Swarm Optimization;
