@@ -158,6 +158,10 @@ A. Gandomi and A. Alavi. Krill herd: A new bio-inspired optimization algorithm. 
 
 W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
 
+## Pigeon-Inspired Optimization (PIO)
+
+H. Duan and P. Qiao. Pigeon-inspired optimization:a new swarm intelligence optimizerfor air robot path planning. International Journal of IntelligentComputing and Cybernetics (2014).
+
 ## Particle Swarm Optimization (PSO)
 
 J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
