@@ -47,11 +47,15 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_es.py: Evolution Strategies;
  * create_foa.py: Forest Optimization Algorithm;
  * create_ga.py: Genetic Algorithm;
+ * create_ghs.py: Global-Best Harmony Search;
+ * create_goghs.py: Generalized Opposition Global-Best Harmony Search;
  * create_gp.py: Genetic Programming;
  * create_hs.py: Harmony Search;
  * create_ihs.py: Improved Harmony Search;
  * create_iwo.py: Invasive Weed Optimization;
- * create_rra.py: Runner-Root Algorithm.
+ * create_nghs.py: Novel Global Harmony Search;
+ * create_rra.py: Runner-Root Algorithm;
+ * create_sghs.py: Self-Adaptive Global-Best Harmony Search.
 
 ### Misc
  * create_cem.py: Cross-Entropy Method;
