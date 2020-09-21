@@ -98,11 +98,18 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_abc.py: Artificial Bee Colony;
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
  * create_ba.py: Bat Algorithm;
+ * create_bfo.py: Bacterial Foraging Optimization;
+ * create_boa.py: Butterfly Optimization Algorithm;
  * create_bwo.py: Black Widow Optimization;
  * create_cs.py: Cuckoo Search;
+ * create_csa.py: Crow Search Algorithm;
+ * create_eho.py: Elephant Herding Optimization;
  * create_fa.py: Firefly Algorithm;
+ * create_ffoa.py: Fruit-Fly Optimization Algorithm;
  * create_fpa.py: Flower Pollination Algorithm;
+ * create_goa.py: Grasshopper Optimization Algorithm;
  * create_kh.py: Krill Herd;
+ * create_mfo.py: Moth-Flame Optimization;
  * create_mrfo.py: Manta Ray Foraging Optimization;
  * create_pio.py: Pigeon-Inspired Optimization;
  * create_pso.py: Particle Swarm Optimization;
@@ -110,6 +117,10 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_savpso.py: Self-Adaptive Velocity Particle Swarm Optimization;
  * create_sbo.py: Satin Bowerbird Optimization;
  * create_sca.py: Sine Cosine Algorithm;
+ * create_sfo.py: Sailfish Optimizer;
+ * create_sos.py: Symbiotic Organisms Search;
+ * create_ssa.py: Salp Swarm Algorithm;
+ * create_sso.py: Simplified Swarm Optimization;
  * create_vpso.py: Vertical Particle Swarm Optimization;
  * create_woa.py: Whale Optimization Algorithm.
 
