@@ -216,6 +216,14 @@ A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimiza
 
 X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
 
+## Bacterial Foraging Optimization (BFO)
+
+S. Das et al. Bacterial Foraging Optimization Algorithm: Theoretical Foundations, Analysis, and Applications. Foundations of Computational Intelligence (2009).
+
+## Butterfly Optimization Algorithm (BOA)
+
+S. Arora and S. Singh. Butterfly optimization algorithm: a novel approach for global optimization. Soft Computing (2019).
+
 ## Black Widow Optimization (BWO)
 
 V. Hayyolalam and A. Kazem. Black Widow Optimization Algorithm: A novel meta-heuristic approach for solving engineering optimization problems. Engineering Applications of Artificial Intelligence (2020). 
@@ -224,17 +232,37 @@ V. Hayyolalam and A. Kazem. Black Widow Optimization Algorithm: A novel meta-heu
 
 X.-S. Yang and D. Suash. Cuckoo search via Lévy flights. World Congress on Nature & Biologically Inspired Computing (2009).
 
+## Crow Search Algorithm (CSA)
+
+A. Askarzadeh. A novel metaheuristic method for solving constrained engineering optimization problems: Crow search algorithm. Computers & Structures (2016).
+
+## Elephant Herding Optimization (EHO)
+
+G.-G. Wang, S. Deb and L. Coelho. Elephant Herding Optimization. International Symposium on Computational and Business Intelligence (2015).
+
 ## Firefly Algorithm (FA)
 
 X.-S. Yang. Firefly algorithms for multimodal optimization. International symposium on stochastic algorithms (2009).
+
+## Fruit-Fly Optimization Algorithm (FFOA)
+
+W.-T. Pan. A new Fruit Fly Optimization Algorithm: Taking the financial distress model as an example. Knowledge-Based Systems (2012).
 
 ## Flower Pollination Algorithm (FPA)
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
 
+## Grasshopper Optimization Algorithm (GOA)
+
+S. Saremi, S. Mirjalili and A. Lewis. Grasshopper Optimisation Algorithm: Theory and application. Advances in Engineering Software (2017).
+
 ## Krill Herd (KH)
 
 A. Gandomi and A. Alavi. Krill herd: A new bio-inspired optimization algorithm. Communications in Nonlinear Science and Numerical Simulation (2012).
+
+## Moth-Flame Optimization (MFO)
+
+S. Mirjalili. Moth-flame optimization algorithm: A novel nature-inspired heuristic paradigm. Knowledge-Based Systems (2015).
 
 ## Manta Ray Foraging Optimization (MRFO)
 
@@ -263,6 +291,22 @@ S. H. S. Moosavi and V. K. Bardsiri. Satin bowerbird optimizer: a new optimizati
 ## Sine Cosine Algorithm (SCA)
 
 S. Mirjalili. SCA: A Sine Cosine Algorithm for solving optimization problems. Knowledge-Based Systems (2016).
+
+## Sailfish Optimizer (SFO)
+
+S. Shadravan, H. Naji and V. Bardsiri. The Sailfish Optimizer: A novel nature-inspired metaheuristic algorithm for solving constrained engineering optimization problems. Engineering Applications of Artificial Intelligence (2019).
+
+## Symbiotic Organisms Search (SOS)
+
+M.-Y. Cheng and D. Prayogo. Symbiotic Organisms Search: A new metaheuristic optimization algorithm. Computers & Structures (2014).
+
+## Salp Swarm Algorithm (SSA)
+
+S. Mirjalili et al. Salp Swarm Algorithm: A bio-inspired optimizer for engineering design problems. Advances in Engineering Software (2017).
+
+## Simplified Swarm Optimization (SSO)
+
+C. Bae et al. A new simplified swarm optimization (SSO) using exchange local search scheme. International Journal of Innovative Computing, Information and Control (2012).
 
 ## Vertical Particle Swarm Optimization (VPSO)
 
