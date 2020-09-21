@@ -108,7 +108,7 @@ F. Demir et al. A survival classification method for hepatocellular carcinoma pa
 
 ## Grid Search (GS)
 
-J. Bergstra, and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
+J. Bergstra and Y. Bengio. Random search for hyper-parameter optimization. Journal of machine learning research (2012).
 
 ## Hill Climbing (HC)
 
@@ -118,7 +118,7 @@ S. Skiena. The Algorithm Design Manual (2010).
 
 ## Artificial Ecosystem-based Optimization (AEO)
 
-W. Zhao, L. Wang, and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
+W. Zhao, L. Wang and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
 
 ## Coyote Optimization Algorithm (COA)
 
@@ -130,11 +130,11 @@ G. Dhiman and V. Kumar. Emperor penguin optimizer: A bio-inspired algorithm for 
 
 ## Germinal Center Optimization (GCO)
 
-C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
+C. Villaseñor et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
 
 ## Grey Wolf Optimizer (GWO)
 
-S. Mirjalili, S. Mirjalili, A. Lewis. Grey Wolf Optimizer. Advances in Engineering Software (2014).
+S. Mirjalili, S. Mirjalili and A. Lewis. Grey Wolf Optimizer. Advances in Engineering Software (2014).
 
 ## Harris Hawks Optimization (HHO)
 
@@ -150,17 +150,33 @@ A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for
 
 # Science (Physics and Chemistry)
 
+## Atom Search Optimization (ASO)
+
+W. Zhao, L. Wang and Z. Zhang. A novel atom search optimization for dispersion coefficient estimation in groundwater. Future Generation Computer Systems (2019).
+
 ## Black Hole (BH)
 
 A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences (2013).
 
 ## Eletromagnetic Field Optimization (EFO)
 
-H. Abedinpourshotorban, et al. Electromagnetic field optimization: A physics-inspired metaheuristic optimization algorithm. Swarm and Evolutionary Computation (2016).
+H. Abedinpourshotorban et al. Electromagnetic field optimization: A physics-inspired metaheuristic optimization algorithm. Swarm and Evolutionary Computation (2016).
+
+## Equilibrium Optimizer (EO)
+
+A. Faramarzi et al. Equilibrium optimizer: A novel optimization algorithm. Knowledge-Based Systems (2020).
 
 ## Gravitational Search Algorithm (GSA)
 
 E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
+
+## Henry Gas Solubility Optimization (HGSO)
+
+F. Hashim et al. Henry gas solubility optimization: A novel physics-based algorithm. Future Generation Computer Systems (2019).
+
+## Magnetic Optimization Algorithm (MOA)
+
+M.-H. Tayarani and M.-R. Akbarzadeh. Magnetic-inspired optimization algorithms: Operators and structures. Swarm and Evolutionary Computation (2014).
 
 ## Multi-Verse Optimizer (MVO)
 
@@ -170,13 +186,21 @@ S. Mirjalili, S. M. Mirjalili and A. Hatamlou. Multi-verse optimizer: a nature-i
 
 A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approach to the structure analysis of crystals. Acta Crystallographica (1981).
 
+## Tug Of War Optimization (TWO)
+
+A. Kaveh. Tug of War Optimization. Advances in Metaheuristic Algorithms for Optimal Design of Structures (2016).
+
 ## Water Cycle Algorithm (WCA)
 
 H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures (2012).
 
 ## Wind Driven Optimization (WDO)
 
-Z. Bayraktar, et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
+Z. Bayraktar et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
+
+## Water Wave Optimization (WWO)
+
+Y.-J. Zheng. Water wave optimization: A new nature-inspired metaheuristic. Computers & Operations Research (2015).
 
 # Swarm-based
 
