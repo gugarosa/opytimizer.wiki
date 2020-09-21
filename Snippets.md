@@ -70,15 +70,24 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_ppa.py: Parasitism-Predation Algorithm.
 
 ### Science
+ * create_aso.py: Atom Search Optimization;
  * create_bh.py: Black Hole;
  * create_efo.py: Eletromagnetic Field Optimization;
+ * create_eo.py: Equilibrium Optimizer;
  * create_gsa.py: Gravitational Search Algorithm;
+ * create_hgso.py: Henry Gas Solubility Optimization;
+ * create_moa.py: Magnetic Optimization Algorithm;
  * create_mvo.py: Multi-Verse Optimizer;
  * create_sa.py: Simulated Annealing;
+ * create_two.py: Tug Of War Optimization;
  * create_wca.py: Water Cycle Algorithm;
- * create_wdo.py: Wind Driven Optimization.
+ * create_wdo.py: Wind Driven Optimization;
+ * create_wwo.py: Water Wave Optimization.
 
 ### Social
+ * create_bso.py: Brain Storm Optimization;
+ * create_ci.py: Cohort Intelligence;
+ * create_qsa.py: Queuing Search Algorithm;
  * create_ssd.py: Social Ski-Driver.
 
 ### Swarm
