@@ -78,6 +78,18 @@ F. Merrikh-Bayat. The runner-root algorithm: A metaheuristic for solving unimoda
 
 # Human Social Behavior
 
+## Brain Storm Optimization (BSO)
+
+Y. Shi. Brain Storm Optimization Algorithm. International Conference in Swarm Intelligence (2011).
+
+## Cohort Intelligence (CI)
+
+A. Kulkarni, G. Krishnasamy and A. Abraham. Cohort Intelligence: A Socio-inspired Optimization Method. Computational Intelligence and Complexity (2017).
+
+## Queuing Search Algorithm (QSA)
+
+J. Zhang et al. Queuing search algorithm: A novel metaheuristic algorithm for solving engineering optimization problems. Applied Mathematical Modelling (2018).
+
 ## Social Ski-Driver (SSD)
 
 A. Tharwat and T. Gabel. Parameters optimization of support vector machines for imbalanced data using social ski driver algorithm. Neural Computing and Applications (2019).
