@@ -14,6 +14,14 @@ H. Mühlenbein. The equation for response to selection and its use for predictio
 
 # Evolutionary
 
+## Backtracking Search Optimization Algorithm (BSOA)
+
+P. Civicioglu. Backtracking search optimization algorithm for numerical optimization problems. Applied Mathematics and Computation (2013).
+
+## Coral Reefs Optimization (CRO)
+
+S. Salcedo-Sanz et al. The Coral Reefs Optimization Algorithm: A Novel Metaheuristic for Efficiently Solving Optimization Problems. The Scientific World Journal (2014).
+
 ## Differential Evolution (DE)
 
 R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
@@ -25,6 +33,10 @@ A. E. Eiben, J. E. Smith. Introduction to Evolutionary Computing. Natural Comput
 ## Evolution Strategies (ES)
 
 T. Bäck and H.–P. Schwefel. An Overview of Evolutionary Algorithms for Parameter Optimization. Evolutionary Computation (1993).
+
+## Forest Optimization Algorithm (FOA)
+
+M. Ghaemi and M. Feizi-Derakhshi. Forest Optimization Algorithm. Expert Systems with Applications (2014).
 
 ## Genetic Algorithm (GA)
 
@@ -60,6 +72,10 @@ A. R. Mehrabian and C. Lucas. A novel numerical optimization algorithm inspired 
 
 Q.-K. Pan, P. Suganthan, M. Tasgetiren, J. Liang. A self-adaptive global best harmony search algorithm for continuous optimization problems. Applied Mathematics and Computation (2010). 
 
+## Runner-Root Algorithm (RRA)
+
+F. Merrikh-Bayat. The runner-root algorithm: A metaheuristic for solving unimodal and multimodal optimization problems inspired by runners and roots of plants in nature. Applied Soft Computing (2015).
+
 # Human Social Behavior
 
 ## Social Ski-Driver (SSD)
@@ -71,6 +87,10 @@ A. Tharwat and T. Gabel. Parameters optimization of support vector machines for 
 ## Cross-Entropy Method (CEM)
 
 R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. European Journal of Operations Research (1997).
+
+## Darcy Optimization Algorithm (DOA)
+
+F. Demir et al. A survival classification method for hepatocellular carcinoma patients with chaotic Darcy optimization method based feature selection. Medical Hypotheses (2020).
 
 ## Grid Search (GS)
 
@@ -86,9 +106,33 @@ S. Skiena. The Algorithm Design Manual (2010).
 
 W. Zhao, L. Wang, and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
 
+## Coyote Optimization Algorithm (COA)
+
+J. Pierezan and L. Coelho. Coyote Optimization Algorithm: A New Metaheuristic for Global Optimization Problems. IEEE Congress on Evolutionary Computation (CEC) (2018).
+
+## Emperor Penguin Optimizer (EPO)
+
+G. Dhiman and V. Kumar. Emperor penguin optimizer: A bio-inspired algorithm for engineering problems. Knowledge-Based Systems (2018).
+
 ## Germinal Center Optimization (GCO)
 
 C. Villaseñor, et al. Germinal center optimization algorithm. International Journal of Computational Intelligence Systems (2018).
+
+## Grey Wolf Optimizer (GWO)
+
+S. Mirjalili, S. Mirjalili, A. Lewis. Grey Wolf Optimizer. Advances in Engineering Software (2014).
+
+## Harris Hawks Optimization (HHO)
+
+A. Heidari et al. Harris hawks optimization: Algorithm and applications. Future Generation Computer Systems (2019).
+
+## Lion Optimization Algorithm (LOA)
+
+M. Yazdani and F. Jolai. Lion Optimization Algorithm (LOA): A nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering (2016).
+
+## Parasitism-Predation Algorithm (PPA)
+
+A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for feature selection. Ain Shams Engineering Journal (2020).
 
 # Science (Physics and Chemistry)
 
