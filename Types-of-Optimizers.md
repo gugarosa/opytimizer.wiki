@@ -80,6 +80,10 @@ F. Merrikh-Bayat. The runner-root algorithm: A metaheuristic for solving unimoda
 
 # Human Social Behavior
 
+## Algorithm of the Innovative Gunner (AIG)
+
+P. Pijarski and P. Kacejko. A new metaheuristic optimization method: the algorithm of the innovative gunner (AIG). Engineering Optimization (2019).
+
 ## Brain Storm Optimization (BSO)
 
 Y. Shi. Brain Storm Optimization Algorithm. International Conference in Swarm Intelligence (2011).
