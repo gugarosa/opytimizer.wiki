@@ -94,6 +94,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_wwo.py: Water Wave Optimization.
 
 ### Social
+ * create_aig.py: Algorithm of the Innovative Gunner;
  * create_bso.py: Brain Storm Optimization;
  * create_ci.py: Cohort Intelligence;
  * create_isa.py: Interactive Search Algorithm;
