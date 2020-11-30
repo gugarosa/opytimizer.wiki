@@ -71,32 +71,40 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_gwo.py: Grey Wolf Optimizer;
  * create_hho.py: Harris Hawks Optimization;
  * create_loa.py: Lion Optimization Algorithm;
- * create_ppa.py: Parasitism-Predation Algorithm.
+ * create_lpoa.py: Lion Pride Optimization Algorithm;
+ * create_ppa.py: Parasitism-Predation Algorithm;
+ * create_pvs.py: Passing Vehicle Search.
 
 ### Science
  * create_aso.py: Atom Search Optimization;
  * create_bh.py: Black Hole;
  * create_efo.py: Eletromagnetic Field Optimization;
  * create_eo.py: Equilibrium Optimizer;
+ * create_esa.py: Electro-Search Algorithm;
  * create_gsa.py: Gravitational Search Algorithm;
  * create_hgso.py: Henry Gas Solubility Optimization;
+ * create_lsa.py: Lightning Search Algorithm;
  * create_moa.py: Magnetic Optimization Algorithm;
  * create_mvo.py: Multi-Verse Optimizer;
  * create_sa.py: Simulated Annealing;
  * create_two.py: Tug Of War Optimization;
  * create_wca.py: Water Cycle Algorithm;
  * create_wdo.py: Wind Driven Optimization;
+ * create_weo.py: Water Evaporation Optimization;
  * create_wwo.py: Water Wave Optimization.
 
 ### Social
  * create_bso.py: Brain Storm Optimization;
  * create_ci.py: Cohort Intelligence;
+ * create_isa.py: Interactive Search Algorithm;
+ * create_mvpa.py: Most Valuable Player Algorithm;
  * create_qsa.py: Queuing Search Algorithm;
  * create_ssd.py: Social Ski-Driver.
 
 ### Swarm
  * create_abc.py: Artificial Bee Colony;
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
+ * create_af.py: Artificial Flora;
  * create_ba.py: Bat Algorithm;
  * create_bfo.py: Bacterial Foraging Optimization;
  * create_boa.py: Butterfly Optimization Algorithm;
@@ -107,6 +115,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_fa.py: Firefly Algorithm;
  * create_ffoa.py: Fruit-Fly Optimization Algorithm;
  * create_fpa.py: Flower Pollination Algorithm;
+ * create_fso.py: Flying Squirrel Optimizer;
  * create_goa.py: Grasshopper Optimization Algorithm;
  * create_kh.py: Krill Herd;
  * create_mfo.py: Moth-Flame Optimization;
@@ -121,6 +130,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_sos.py: Symbiotic Organisms Search;
  * create_ssa.py: Salp Swarm Algorithm;
  * create_sso.py: Simplified Swarm Optimization;
+ * create_stoa.py: Sooty Tern Optimization Algorithm;
  * create_vpso.py: Vertical Particle Swarm Optimization;
  * create_woa.py: Whale Optimization Algorithm.
 
