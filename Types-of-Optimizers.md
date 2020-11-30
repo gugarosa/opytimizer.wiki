@@ -88,6 +88,14 @@ Y. Shi. Brain Storm Optimization Algorithm. International Conference in Swarm In
 
 A. Kulkarni, G. Krishnasamy and A. Abraham. Cohort Intelligence: A Socio-inspired Optimization Method. Computational Intelligence and Complexity (2017).
 
+## Interactive Search Algorithm (ISA)
+
+A. Mortazavi, V. Toğan and A. Nuhoğlu. Interactive search algorithm: A new hybrid metaheuristic optimization algorithm. Engineering Applications of Artificial Intelligence (2018).
+
+## Most Valuable Player Algorithm (MVPA)
+
+H. Bouchekara. Most Valuable Player Algorithm: a novel optimization algorithm inspired from sport. Operational Research (2017).
+
 ## Queuing Search Algorithm (QSA)
 
 J. Zhang et al. Queuing search algorithm: A novel metaheuristic algorithm for solving engineering optimization problems. Applied Mathematical Modelling (2018).
@@ -144,6 +152,10 @@ A. Heidari et al. Harris hawks optimization: Algorithm and applications. Future 
 
 M. Yazdani and F. Jolai. Lion Optimization Algorithm (LOA): A nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering (2016).
 
+## Lion Pride Optimization Algorithm (LPOA)
+
+A. Kaveh and S. Mahjoubi. Lion Pride Optimization Algorithm: A meta-heuristic method for global optimization problems. Scientia Iranica (2018).
+
 ## Parasitism-Predation Algorithm (PPA)
 
 A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for feature selection. Ain Shams Engineering Journal (2020).
@@ -166,6 +178,10 @@ H. Abedinpourshotorban et al. Electromagnetic field optimization: A physics-insp
 
 A. Faramarzi et al. Equilibrium optimizer: A novel optimization algorithm. Knowledge-Based Systems (2020).
 
+## Electro-Search Algorithm (ESA)
+
+A. Tabari and A. Ahmad. A new optimization method: Electro-Search algorithm. Computers & Chemical Engineering (2017).
+
 ## Gravitational Search Algorithm (GSA)
 
 E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algorithm. Information Sciences (2009).
@@ -173,6 +189,10 @@ E. Rashedi, H. Nezamabadi-Pour and S. Saryazdi. GSA: a gravitational search algo
 ## Henry Gas Solubility Optimization (HGSO)
 
 F. Hashim et al. Henry gas solubility optimization: A novel physics-based algorithm. Future Generation Computer Systems (2019).
+
+## Lightning Search Algorithm (LSA)
+
+H. Shareef, A. Ibrahim and A. Mutlag. Lightning search algorithm. Applied Soft Computing (2015).
 
 ## Magnetic Optimization Algorithm (MOA)
 
@@ -198,6 +218,10 @@ H. Eskandar. Water cycle algorithm – A novel metaheuristic optimization method
 
 Z. Bayraktar et al. The wind driven optimization technique and its application in electromagnetics. IEEE transactions on antennas and propagation (2013).
 
+## Water Evaporation Optimization (WEO)
+
+A. Kaveh and T. Bakhshpoori. Water Evaporation Optimization: A novel physically inspired optimization algorithm. Computers & Structures (2016).
+
 ## Water Wave Optimization (WWO)
 
 Y.-J. Zheng. Water wave optimization: A new nature-inspired metaheuristic. Computers & Operations Research (2015).
@@ -211,6 +235,10 @@ D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical fun
 ## Adaptive Inertia Weight Particle Swarm Optimization (AIWPSO)
 
 A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing (2011).
+
+## Artificial Flora (AF)
+
+L. Cheng, W. Xue-han and Y. Wang. Artificial flora (AF) optimization algorithm. Applied Sciences (2018).
 
 ## Bat Algorithm (BA)
 
@@ -251,6 +279,10 @@ W.-T. Pan. A new Fruit Fly Optimization Algorithm: Taking the financial distress
 ## Flower Pollination Algorithm (FPA)
 
 X.-S. Yang. Flower pollination algorithm for global optimization. International conference on unconventional computing and natural computation (2012).
+
+## Flying Squirrel Optimizer (FSO)
+
+G. Azizyan et al. Flying Squirrel Optimizer (FSO): A novel SI-based optimization algorithm for engineering problems. Iranian Journal of Optimization (2019).
 
 ## Grasshopper Optimization Algorithm (GOA)
 
@@ -307,6 +339,10 @@ S. Mirjalili et al. Salp Swarm Algorithm: A bio-inspired optimizer for engineeri
 ## Simplified Swarm Optimization (SSO)
 
 C. Bae et al. A new simplified swarm optimization (SSO) using exchange local search scheme. International Journal of Innovative Computing, Information and Control (2012).
+
+## Sooty Tern Optimization Algorithm (STOA)
+
+G. Dhiman and A. Kaur. STOA: A bio-inspired based optimization algorithm for industrial engineering problems. Engineering Applications of Artificial Intelligence (2019).
 
 ## Vertical Particle Swarm Optimization (VPSO)
 
