@@ -310,7 +310,7 @@ W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio
 
 ## Pigeon-Inspired Optimization (PIO)
 
-H. Duan and P. Qiao. Pigeon-inspired optimization:a new swarm intelligence optimizerfor air robot path planning. International Journal of IntelligentComputing and Cybernetics (2014).
+H. Duan and P. Qiao. Pigeon-inspired optimization:a new swarm intelligence optimizerfor air robot path planning. International Journal of Intelligent Computing and Cybernetics (2014).
 
 ## Particle Swarm Optimization (PSO)
 
