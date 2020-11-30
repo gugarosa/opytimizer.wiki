@@ -160,6 +160,10 @@ A. Kaveh and S. Mahjoubi. Lion Pride Optimization Algorithm: A meta-heuristic me
 
 A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for feature selection. Ain Shams Engineering Journal (2020).
 
+## Passing Vehicle Search (PVS)
+
+P. Savsani and V. Savsani. Passing vehicle search (PVS): A novel metaheuristic algorithm. Applied Mathematical Modelling (2016).
+
 # Science (Physics and Chemistry)
 
 ## Atom Search Optimization (ASO)
