@@ -80,10 +80,6 @@ F. Merrikh-Bayat. The runner-root algorithm: A metaheuristic for solving unimoda
 
 # Human Social Behavior
 
-## Algorithm of the Innovative Gunner (AIG)
-
-P. Pijarski and P. Kacejko. A new metaheuristic optimization method: the algorithm of the innovative gunner (AIG). Engineering Optimization (2019).
-
 ## Brain Storm Optimization (BSO)
 
 Y. Shi. Brain Storm Optimization Algorithm. International Conference in Swarm Intelligence (2011).
@@ -169,6 +165,10 @@ A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for
 P. Savsani and V. Savsani. Passing vehicle search (PVS): A novel metaheuristic algorithm. Applied Mathematical Modelling (2016).
 
 # Science (Physics and Chemistry)
+
+## Algorithm of the Innovative Gunner (AIG)
+
+P. Pijarski and P. Kacejko. A new metaheuristic optimization method: the algorithm of the innovative gunner (AIG). Engineering Optimization (2019).
 
 ## Atom Search Optimization (ASO)
 
