@@ -14,7 +14,7 @@ H. Mühlenbein. The equation for response to selection and its use for predictio
 
 # Evolutionary
 
-## Backtracking Search Optimization Algorithm (BSOA)
+## Backtracking Search Optimization Algorithm (BSA)
 
 P. Civicioglu. Backtracking search optimization algorithm for numerical optimization problems. Applied Mathematics and Computation (2013).
 
