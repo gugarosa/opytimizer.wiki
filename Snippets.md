@@ -40,7 +40,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_udma.py: Univariate Marginal Distribution Algorithm.
 
 ### Evolutionary
- * create_bsoa.py: Backtracking Search Optimization Algorithm;
+ * create_bsa.py: Backtracking Search Optimization Algorithm;
  * create_cro.py: Coral Reefs Optimization;
  * create_de.py: Differential Evolution;
  * create_ep.py: Evolutionary Programming;
