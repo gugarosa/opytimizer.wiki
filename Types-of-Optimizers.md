@@ -296,6 +296,10 @@ G. Azizyan et al. Flying Squirrel Optimizer (FSO): A novel SI-based optimization
 
 S. Saremi, S. Mirjalili and A. Lewis. Grasshopper Optimisation Algorithm: Theory and application. Advances in Engineering Software (2017).
 
+## Jellyfish Search (JS)
+
+J.-S. Chou and D.-N. Truong. A novel metaheuristic optimizer inspired by behavior of jellyfish in ocean. Applied Mathematics and Computation (2020).
+
 ## Krill Herd (KH)
 
 A. Gandomi and A. Alavi. Krill herd: A new bio-inspired optimization algorithm. Communications in Nonlinear Science and Numerical Simulation (2012).
