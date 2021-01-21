@@ -118,6 +118,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_fpa.py: Flower Pollination Algorithm;
  * create_fso.py: Flying Squirrel Optimizer;
  * create_goa.py: Grasshopper Optimization Algorithm;
+ * create_js.py: Jellyfish Search;
  * create_kh.py: Krill Herd;
  * create_mfo.py: Moth-Flame Optimization;
  * create_mrfo.py: Manta Ray Foraging Optimization;
