@@ -310,7 +310,11 @@ S. Mirjalili. Moth-flame optimization algorithm: A novel nature-inspired heurist
 
 ## Manta Ray Foraging Optimization (MRFO)
 
-W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020). 
+W. Zhao, Z. Zhang and L. Wang. Manta Ray Foraging Optimization: An effective bio-inspired optimizer for engineering applications. Engineering Applications of Artificial Intelligence (2020).
+
+## Non-Bounded Jellyfish Search (NBJS)
+
+Publication pending.
 
 ## Pigeon-Inspired Optimization (PIO)
 
