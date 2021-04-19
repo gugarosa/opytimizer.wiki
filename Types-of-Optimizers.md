@@ -106,6 +106,10 @@ A. Tharwat and T. Gabel. Parameters optimization of support vector machines for 
 
 # Miscellaneous
 
+## Arithmetic Optimization Algorithm (AOA)
+
+L. Abualigah et al. The Arithmetic Optimization Algorithm. Computer Methods in Applied Mechanics and Engineering (2021).
+
 ## Cross-Entropy Method (CEM)
 
 R. Y. Rubinstein. Optimization of Computer simulation Models with Rare Events. European Journal of Operations Research (1997).
@@ -127,6 +131,10 @@ S. Skiena. The Algorithm Design Manual (2010).
 ## Artificial Ecosystem-based Optimization (AEO)
 
 W. Zhao, L. Wang and Z. Zhang. Artificial ecosystem-based optimization: a novel nature-inspired meta-heuristic algorithm. Neural Computing and Applications (2019).
+
+## Aquila Optimizer (AO)
+
+L. Abualigah et al. Aquila Optimizer: A novel meta-heuristic optimization Algorithm. Computers & Industrial Engineering (2021).
 
 ## Coyote Optimization Algorithm (COA)
 
