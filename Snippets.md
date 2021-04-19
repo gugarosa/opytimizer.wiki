@@ -58,6 +58,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_sghs.py: Self-Adaptive Global-Best Harmony Search.
 
 ### Misc
+ * create_aoa.py: Arithmetic Optimization Algorithm; 
  * create_cem.py: Cross-Entropy Method;
  * create_doa.py: Darcy Optimization Algorithm;
  * create_gs.py: Grid Search;
@@ -65,6 +66,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ### Population
  * create_aeo.py: Artificial Ecosystem-based Optimization;
+ * create_ao.py: Aquila Optimizer;
  * create_coa.py: Coyote Optimization Algorithm;
  * create_epo.py: Emperor Penguin Optimizer;
  * create_gco.py: Germinal Center Optimization;
