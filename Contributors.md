@@ -13,3 +13,5 @@ Algorithms, Optimizers, Integrations? We will always need more and more. Why don
 * Douglas Rodrigues
 
 * Luiz Felix
+
+* Mateus Roder
