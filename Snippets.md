@@ -15,7 +15,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_node.py: Node class creation, which is used for the tree-based Search Space.
 
 ## Functions
-* create_weighted_function.py: Instead of working with single-objective optimization, one might need additional objectives.
+ * create_constrained_function.py: Constrained single-objective function;
+ * create_weighted_function.py: Weighted multi-objective function.
 
 ## Integrations
  * Learnergy: Energy-based machine learning algorithms;
@@ -26,7 +27,6 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * Tensorflow: Another renowed tensor-based machine learning package.
 
 ## Math
- * benchmarking_functions.py: A collection of several benchmarking functions that can be optimized;
  * calculate_hypercomplex_numbers.py: A how-to guide in using hypercomplex numbers;
  * general_purpose.py: General purpose functions implemented to assist other methods;
  * generate_distributions.py: How-to generate distributions;
@@ -147,8 +147,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_tree_space.py: A tree-based Search Space that guides the Genetic Programming.
 
 ## Utils
- * load_history.py: A follow-up script to load History objects;
- * load_mnist.py: One might need loading additional datasets to fulfill the integrations' scripts.
+ * custom_callbacks.py: Defines customizable callbacks;
+ * interact_with_history.py: Explains how to interact with the optimization history object.
 
 ## Visualization
  * convergence_plots.py: A helper that will guide you in loading a History object and creating a convergence plot of it;
