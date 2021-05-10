@@ -1,13 +1,22 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Opytimizer, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+
+### Additional Features
+ * create_optimization_checkpoints.py: How-to create checkpoints of optimization procedure;
+ * multiple_optimization_runnings.py: How-to invoke multiple optimizations using the same object;
+ * resume_optimization_from_file.py: How-to resume an optimization from a model saved in disk.
+
+### Multi-Objective
+ * multi_objective_optimization.py: How-to optimize multi-objective functions.
+
+### Single-Objective
  * boolean_optimization.py: How-to optimize boolean functions;
- * constrained_single_objective_optimization.py: How-to optimize constrained single-objective functions;
+ * constrained_standard_optimization.py: How-to optimize constrained single-objective functions;
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
  * grid_search_optimization.py: How-to optimize functions with Grid Search;
- * hyper_space_optimization.py: How-to optimize functions with hypercomplex numbers;
- * multi_objective_optimization.py: How-to optimize multi-objective functions;
- * single_objective_optimization.py: How-to optimize single-objective functions.
+ * hyper_complex_optimization.py: How-to optimize functions with hypercomplex numbers;
+ * standard_optimization.py: How-to optimize single-objective functions.
 
 ## Core
  * create_agent.py: Agent class creation;
