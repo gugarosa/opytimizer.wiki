@@ -43,7 +43,7 @@ We want to optimize things, right? So you can define whatever your desires are. 
 
 ```Python
 # Creates Function's object
-function = Function(pointer=Sphere())
+function = Function(Sphere())
 ```
 
 Finally, we can plug everything into your tasker, Opytimizer. With this class in hand, send a start command to initiate the optimization smoothly.
