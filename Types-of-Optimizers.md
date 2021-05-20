@@ -164,6 +164,10 @@ M. Yazdani and F. Jolai. Lion Optimization Algorithm (LOA): A nature-inspired me
 
 A. Kaveh and S. Mahjoubi. Lion Pride Optimization Algorithm: A meta-heuristic method for global optimization problems. Scientia Iranica (2018).
 
+## Owl Search Algorithm (OSA)
+
+M. Jain, S. Maurya, A. Rani and V. Singh. Owl search algorithm: A novelnature-inspired heuristic paradigm for global optimization. Journal of Intelligent & Fuzzy Systems (2018).
+
 ## Parasitism-Predation Algorithm (PPA)
 
 A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for feature selection. Ain Shams Engineering Journal (2020).
