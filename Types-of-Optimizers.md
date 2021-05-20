@@ -222,6 +222,10 @@ S. Mirjalili, S. M. Mirjalili and A. Hatamlou. Multi-verse optimizer: a nature-i
 
 A. Khachaturyan, S. Semenovsovskaya and B. Vainshtein. The thermodynamic approach to the structure analysis of crystals. Acta Crystallographica (1981).
 
+## Thermal Exchange Optimization (TEO)
+
+A. Kaveh and A. Dadras. A novel meta-heuristic optimization algorithm: Thermal exchange optimization. Advances in Engineering Software (2017).
+
 ## Tug Of War Optimization (TWO)
 
 A. Kaveh. Tug of War Optimization. Advances in Metaheuristic Algorithms for Optimal Design of Structures (2016).
