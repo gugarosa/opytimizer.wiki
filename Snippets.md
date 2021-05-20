@@ -99,6 +99,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_moa.py: Magnetic Optimization Algorithm;
  * create_mvo.py: Multi-Verse Optimizer;
  * create_sa.py: Simulated Annealing;
+ * create_teo.py: Thermal Exchange Optimization;
  * create_two.py: Tug Of War Optimization;
  * create_wca.py: Water Cycle Algorithm;
  * create_wdo.py: Wind Driven Optimization;
