@@ -85,7 +85,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_lpoa.py: Lion Pride Optimization Algorithm;
  * create_osa.py: Owl Search Algorithm;
  * create_ppa.py: Parasitism-Predation Algorithm;
- * create_pvs.py: Passing Vehicle Search.
+ * create_pvs.py: Passing Vehicle Search;
+ * create_rfo.py: Red Fox Optimization.
 
 ### Science
  * create_aig.py: Algorithm of the Innovative Gunner;
