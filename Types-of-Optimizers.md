@@ -176,6 +176,10 @@ A. Mohamed et al. Parasitism – Predation algorithm (PPA): A novel approach for
 
 P. Savsani and V. Savsani. Passing vehicle search (PVS): A novel metaheuristic algorithm. Applied Mathematical Modelling (2016).
 
+## Red Fox Optimization (RFO)
+
+D. Polap and M. Woźniak. Red fox optimization algorithm. Expert Systems with Applications (2021).
+
 # Science (Physics and Chemistry)
 
 ## Algorithm of the Innovative Gunner (AIG)
