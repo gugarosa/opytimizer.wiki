@@ -82,7 +82,6 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_gwo.py: Grey Wolf Optimizer;
  * create_hho.py: Harris Hawks Optimization;
  * create_loa.py: Lion Optimization Algorithm;
- * create_lpoa.py: Lion Pride Optimization Algorithm;
  * create_osa.py: Owl Search Algorithm;
  * create_ppa.py: Parasitism-Predation Algorithm;
  * create_pvs.py: Passing Vehicle Search;
