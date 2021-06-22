@@ -160,10 +160,6 @@ A. Heidari et al. Harris hawks optimization: Algorithm and applications. Future 
 
 M. Yazdani and F. Jolai. Lion Optimization Algorithm (LOA): A nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering (2016).
 
-## Lion Pride Optimization Algorithm (LPOA)
-
-A. Kaveh and S. Mahjoubi. Lion Pride Optimization Algorithm: A meta-heuristic method for global optimization problems. Scientia Iranica (2018).
-
 ## Owl Search Algorithm (OSA)
 
 M. Jain, S. Maurya, A. Rani and V. Singh. Owl search algorithm: A novelnature-inspired heuristic paradigm for global optimization. Journal of Intelligent & Fuzzy Systems (2018).
