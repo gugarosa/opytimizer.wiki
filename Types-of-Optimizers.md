@@ -18,10 +18,6 @@ H. Mühlenbein. The equation for response to selection and its use for predictio
 
 P. Civicioglu. Backtracking search optimization algorithm for numerical optimization problems. Applied Mathematics and Computation (2013).
 
-## Coral Reefs Optimization (CRO)
-
-S. Salcedo-Sanz et al. The Coral Reefs Optimization Algorithm: A Novel Metaheuristic for Efficiently Solving Optimization Problems. The Scientific World Journal (2014).
-
 ## Differential Evolution (DE)
 
 R. Storn. On the usage of differential evolution for function optimization. Proceedings of North American Fuzzy Information Processing (1996).
@@ -267,10 +263,6 @@ L. Cheng, W. Xue-han and Y. Wang. Artificial flora (AF) optimization algorithm. 
 ## Bat Algorithm (BA)
 
 X.-S. Yang. A new metaheuristic bat-inspired algorithm. Nature inspired cooperative strategies for optimization (2010).
-
-## Bacterial Foraging Optimization (BFO)
-
-S. Das et al. Bacterial Foraging Optimization Algorithm: Theoretical Foundations, Analysis, and Applications. Foundations of Computational Intelligence (2009).
 
 ## Butterfly Optimization Algorithm (BOA)
 
