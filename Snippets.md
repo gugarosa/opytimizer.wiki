@@ -50,7 +50,6 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ### Evolutionary
  * create_bsa.py: Backtracking Search Optimization Algorithm;
- * create_cro.py: Coral Reefs Optimization;
  * create_de.py: Differential Evolution;
  * create_ep.py: Evolutionary Programming;
  * create_es.py: Evolution Strategies;
@@ -120,7 +119,6 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_aiwpso.py: Adaptive Inertia Weight Particle Swarm Optimization;
  * create_af.py: Artificial Flora;
  * create_ba.py: Bat Algorithm;
- * create_bfo.py: Bacterial Foraging Optimization;
  * create_boa.py: Butterfly Optimization Algorithm;
  * create_bwo.py: Black Widow Optimization;
  * create_cs.py: Cuckoo Search;
