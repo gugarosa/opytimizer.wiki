@@ -56,4 +56,4 @@ opt = Opytimizer(space, optimizer, function)
 opt.start(n_iterations=100)
 ```
 
-There you go! Just sequentially put this instruction in a single file and run it. You can also get the file in ```examples/applications/single_objective/standard_optimization.py```. Stay focus and you should be ready for everything.
+There you go! Just sequentially put this instruction in a single file and run it. You can also get the file in ```examples/applications/single_objective/standard_optimization.py```. Stay focused and you should be ready for everything.
