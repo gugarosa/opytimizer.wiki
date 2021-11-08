@@ -157,6 +157,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ## Utils
  * custom_callbacks.py: Defines customizable callbacks;
+ * inspect_optimization_history: Inspects the optimization history;
  * interact_with_history.py: Explains how to interact with the optimization history object.
 
 ## Visualization
