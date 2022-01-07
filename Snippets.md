@@ -12,6 +12,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ### Single-Objective
  * boolean_optimization.py: How-to optimize boolean functions;
+ * calculate_pareto_frontier.py: How-to calculate Pareto frontiers based on pre-defined points;
  * constrained_standard_optimization.py: How-to optimize constrained single-objective functions;
  * genetic_programming_optimization.py: How-to optimize functions with Genetic Programming;
  * grid_search_optimization.py: How-to optimize functions with Grid Search;
@@ -24,8 +25,11 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_node.py: Node class creation, which is used for the tree-based Search Space.
 
 ## Functions
- * create_constrained_function.py: Constrained single-objective function;
- * create_weighted_function.py: Weighted multi-objective function.
+ * create_constrained_function.py: Constrained single-objective function.
+
+### Multi-Objective Functions
+ * create_mlti_objective_function.py: Multi-objective function;
+ * create_mlti_objective_weighted_function.py: Weighted multi-objective function.
 
 ## Integrations
  * Learnergy: Energy-based machine learning algorithms;
