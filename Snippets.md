@@ -28,8 +28,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_constrained_function.py: Constrained single-objective function.
 
 ### Multi-Objective Functions
- * create_mlti_objective_function.py: Multi-objective function;
- * create_mlti_objective_weighted_function.py: Weighted multi-objective function.
+ * create_multi_objective_function.py: Multi-objective function;
+ * create_multi_objective_weighted_function.py: Weighted multi-objective function.
 
 ## Integrations
  * Learnergy: Energy-based machine learning algorithms;
@@ -74,7 +74,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_cem.py: Cross-Entropy Method;
  * create_doa.py: Darcy Optimization Algorithm;
  * create_gs.py: Grid Search;
- * create_hc.py: Hill Climbing.
+ * create_hc.py: Hill Climbing;
+ * create_nds.py: Non-Dominated Sorting.
 
 ### Population
  * create_aeo.py: Artificial Ecosystem-based Optimization;
@@ -156,6 +157,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_boolean_space.py: A boolean-based Search Space used to guide boolean-based objective functions;
  * create_grid_space.py: A custom Search Space based on a grid, which uses only one agent to evaluate all windows inside a desired grid;
  * create_hyper_space.py: Hypercomplex numbers? The hyper Search Space offers the possibility of working with higher dimensions;
+ * create_pareto_space.py: A pareto-based Search Space used to calculate the Pareto frontier of pre-defined data points;
  * create_search_space.py: The traditional creation of the Search Space, which will be used for almost all techniques;
  * create_tree_space.py: A tree-based Search Space that guides the Genetic Programming.
 
