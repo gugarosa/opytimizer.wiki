@@ -122,6 +122,10 @@ J. Bergstra and Y. Bengio. Random search for hyper-parameter optimization. Journ
 
 S. Skiena. The Algorithm Design Manual (2010).
 
+## Non-Dominated Sorting (NDS)
+
+P. Godfrey, R. Shipley and J. Gryz. Algorithms and Analyses for Maximal Vector Computation. The VLDB Journal (2007).
+
 # Populational-based
 
 ## Artificial Ecosystem-based Optimization (AEO)
