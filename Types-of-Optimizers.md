@@ -50,6 +50,10 @@ Z. Guo, S. Wang, X. Yue and H. Yang. Global harmony search with generalized oppo
 
 J. Koza. Genetic programming: On the programming of computers by means of natural selection (1992).
 
+## Geometric Semantic Genetic Programming (GSGP)
+
+A. Moraglio, K. Krawiec and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science (2012).
+
 ## Harmony Search (HS)
 
 Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: Harmony search. Simulation (2001).
