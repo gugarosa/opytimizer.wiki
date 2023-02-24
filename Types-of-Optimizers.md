@@ -52,9 +52,9 @@ J. Koza. Genetic programming: On the programming of computers by means of natura
 
 ## Geometric Semantic Genetic Programming (GSGP)
 
-A. Moraglio, K. Krawiec and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science (2012).
+A. Moraglio, K. Krawiec, and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science (2012).
 
-G. H. de Rosa. J. P. Papa. L. P. Papa. Feature selection using geometric semantic genetic programming. Proceedings of the Genetic and Evolutionary Computation Conference Companion (2017).
+G. H. de Rosa, J. P. Papa, and L. P. Papa. Feature selection using geometric semantic genetic programming. Proceedings of the Genetic and Evolutionary Computation Conference Companion (2017).
 
 ## Harmony Search (HS)
 
